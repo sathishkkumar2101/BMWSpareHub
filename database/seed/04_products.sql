@@ -5,7 +5,7 @@ VALUES
 -- Brakes
 ('bb111111-1111-1111-1111-111111111111', 'c1111111-1111-1111-1111-111111111111', 'BP-X3-001', 'BMW Front Brake Pad Set', 'Genuine OEM ceramic composite front brake pads for high thermal stability and minimal dust emission.', 'BMW OEM', 8499.00, 24, 'https://picsum.photos/seed/brakepad/500/500', 'ACTIVE'),
 ('bb111111-1111-1111-1111-111111111112', 'c1111111-1111-1111-1111-111111111111', 'BD-G01-002', 'BMW Vented Front Brake Disc Rotor', 'High-carbon ventilated steel brake disc rotor designed for optimal heat dissipation and wet friction performance.', 'BMW Genuine Parts', 12999.00, 24, 'https://picsum.photos/seed/brakedisc/500/500', 'ACTIVE'),
-('bb111111-1111-1111-1111-111111111113', 'c1111111-1111-1111-1111-111111111113', 'BS-3S-003', 'BMW Rear Brake Wear Sensor', 'Electronic brake wear indicator sensor with high-temperature resistance insulation wire.', 'BOSCH Automotive', 1499.00, 12, 'https://picsum.photos/seed/brakesensor/500/500', 'ACTIVE'),
+('bb111111-1111-1111-1111-111111111113', 'c1111111-1111-1111-1111-111111111111', 'BS-3S-003', 'BMW Rear Brake Wear Sensor', 'Electronic brake wear indicator sensor with high-temperature resistance insulation wire.', 'BOSCH Automotive', 1499.00, 12, 'https://picsum.photos/seed/brakesensor/500/500', 'ACTIVE'),
 
 -- Filters
 ('bb222222-2222-2222-2222-222222222221', 'c3333333-3333-3333-3333-333333333333', 'AF-G20-101', 'BMW High Flow Engine Air Filter', 'Multi-layer synthetic mesh engine air filter designed to maximum airflow while filtering 99.4% of particulates.', 'BMW OEM', 3299.00, 12, 'https://picsum.photos/seed/airfilter/500/500', 'ACTIVE'),
